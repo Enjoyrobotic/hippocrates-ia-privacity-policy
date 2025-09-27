@@ -1,0 +1,74 @@
+🩺 Política de Privacidad - Hippocrates-AI
+Última actualización: ${new Date().toLocaleDateString('es-ES')}
+
+1. Información General
+Hippocrates-AI es una extensión de Chrome diseñada como herramienta de apoyo al diagnóstico médico. Esta política de privacidad explica cómo recopilamos, usamos y protegemos su información.
+
+⚠️ Importante: Hippocrates-AI es una herramienta de apoyo para profesionales de la salud y NO debe usarse para autodiagnóstico.
+2. Información que Recopilamos
+2.1. Datos Médicos
+Síntomas descritos: Información sobre condiciones médicas proporcionada voluntariamente
+Datos del paciente: Nombre, edad, sexo (opcionales)
+Historial de conversaciones: Interacciones con el sistema de IA
+Búsquedas médicas: Términos buscados en literatura médica
+2.2. Datos Técnicos
+Datos de uso: Funcionalidades utilizadas y frecuencia de uso
+Preferencias: Configuración de la extensión
+Información de diagnóstico: Errores y rendimiento técnico
+3. Cómo Usamos su Información
+✅ Proporcionar análisis médico: Generar recomendaciones basadas en síntomas
+✅ Mejorar la precisión: Aprendizaje del sistema para mejores diagnósticos
+✅ Búsqueda de literatura: Acceder a bases de datos médicas
+✅ Personalización: Adaptar la experiencia a sus preferencias
+✅ Soporte técnico: Resolver problemas y mejorar la extensión
+4. Almacenamiento y Seguridad
+4.1. Local Storage
+Sus datos se almacenan localmente en su navegador usando Chrome Storage API. Ningún dato médico sale de su dispositivo a menos que utilice funciones de búsqueda en línea.
+
+4.2. Encriptación
+Implementamos encriptación básica para datos sensibles usando algoritmos seguros.
+
+4.3. Retención de Datos
+Los datos se mantienen localmente hasta que usted decide eliminarlos. Puede limpiar todo el historial en cualquier momento.
+
+5. Compartición de Datos
+No vendemos, comerciamos ni transferimos sus datos personales a terceros. Excepciones:
+
+🔍 Búsquedas médicas: Al usar PubMed/UpToDate, los términos de búsqueda se envían a estos servicios
+⚖️ Requisitos legales: Cuando sea requerido por ley
+🛡️ Protección de derechos: Para proteger nuestros derechos legales
+6. Sus Derechos
+📤 Acceso: Puede exportar todos sus datos en cualquier momento
+🗑️ Eliminación: Puede borrar todo el historial desde la extensión
+⚙️ Control: Puede desactivar funciones que recopilen datos
+🔍 Transparencia: Esta política detalla todo el procesamiento de datos
+7. Servicios de Terceros
+7.1. APIs Médicas
+Al usar búsquedas de literatura, sus términos de búsqueda se envían a:
+
+PubMed (National Library of Medicine)
+UpToDate (Wolters Kluwer)
+ClinicalTrials.gov (NIH)
+Consulte sus políticas de privacidad respectivas.
+
+7.2. Almacenamiento
+Google Chrome Storage API - Sujeta a la política de privacidad de Google.
+
+8. Seguridad Médica
+🚨 Descargo de Responsabilidad Médica:
+Hippocrates-AI es una herramienta de apoyo al diagnóstico. No sustituye la evaluación de un profesional médico calificado. Los diagnósticos y tratamientos deben ser validados por un médico.
+
+9. Cambios en esta Política
+Notificaremos cambios significativos mediante:
+
+🔔 Notificación en la extensión
+🔄 Solicitud de re-aceptación si los cambios son sustanciales
+10. Contacto
+Para preguntas sobre esta política de privacidad:
+
+📧 Email: privacidad@hippocrates-ai.com
+🩺 Desde la extensión: Use la función de ayuda integrada
+🔧 Soporte técnico: Abra un issue en el repositorio del proyecto
+Tiempo de respuesta: Intentamos responder dentro de 48 horas hábiles.
+
+Hippocrates-AI v2.0 - Herramienta de Apoyo al Diagnóstico Médico
